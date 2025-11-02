@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: white;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+      }
+      .container {
+        background-color: white;
+        width: 800px;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+      }
+      .car1 {
+        background-color: hsl(31, 77%, 52%);
+        width: 33%;
+        padding: 40px;
+      }
+      .car2 {
+        background-color: hsl(184, 100%, 22%);
+        width: 33%;
+        padding: 40px;
+      }
+      .car3 {
+        background-color: hsl(179, 100%, 13%);
+        width: 33%;
+        padding: 40px;
+      }
+      h2 {
+        color: white;
+        font-weight: 700;
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+      p {
+        color: rgba(255, 255, 255, 0.582);
+        font-weight: 400;
+        margin-top: 30px;
+        margin-bottom: 70px;
+      }
+      button {
+        background-color: white;
+        padding: 15px;
+        border-radius: 40px;
+        border-color: white;
+        width: 120px;
+        margin-top: 15px;
+      }
+      @media screen and (max-width:680px){
+           body{
+            align-items: center;
+            min-height: 100%;
+            padding: 20px;
+            overflow-x: auto;
+           }
+           .container{
+            width: 70%;
+            flex-direction: column;
+            margin: 0;
+            border-radius: 10px;
+           }
+          .car1, .car2, .car3{
+            width: 100%;
+            padding: 30px;
+            height: auto;
+          }
+          .car1{
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 0;
+          }
+          .car3{
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            border-top-right-radius: 0;
+          }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="car1">
+        <img src="images/icon-sedans.svg" alt="icon-sedans" />
+        <h2>Sedans</h2>
+        <p>
+          Choose a sedan for its affordability and excellent fuel economy. Ideal
+          for cruising in the city or on your next road trip.
+        </p>
+        <button style="color: hsl(31, 77%, 52%)">
+          <strong>Learn More</strong>
+        </button>
+      </div>
+      <div class="car2">
+        <img src="images/icon-suvs.svg" alt="SUVs" />
+        <h2>SUVs</h2>
+        <p>
+          Take an SUV for its spacious interior, power, and versatility. Perfect
+          for your next family vacation and off-road adventures.
+        </p>
+        <button style="color: hsl(184, 100%, 22%)">
+          <strong>Learn More</strong>
+        </button>
+      </div>
+      <div class="car3">
+        <img src="images/icon-luxury.svg" alt="Luxury" />
+        <h2>Luxury</h2>
+        <p>
+          Cruise in the best car brands without the bloated prices. Enjoy the
+          enhanced comfort of a luxury rental and arrive in style.
+        </p>
+        <button style="color: hsl(179, 100%, 13%)">
+          <strong>Learn More</strong>
+      </button>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
